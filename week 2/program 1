@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Insurance Management - Inline CSS</title>
+</head>
+<body style="background-color:#f0f8ff; font-family: Arial;">
+
+    <h1 style="color: darkblue; text-align: center;">
+        Online Insurance Management System
+    </h1>
+
+    <p style="color: black; font-size: 16px; text-align: center;">
+        Manage your insurance policies easily and securely.
+    </p>
+
+    <h3 style="color: green;">Available Services</h3>
+
+    <ul>
+        <li style="color: brown;">Policy Registration</li>
+        <li style="color: brown;">Premium Payment</li>
+        <li style="color: brown;">Claim Status</li>
+    </ul>
+
+    <button style="background-color: blue; color: white; padding: 10px;">
+        Login
+    </button>
+
+</body>
+</html>
